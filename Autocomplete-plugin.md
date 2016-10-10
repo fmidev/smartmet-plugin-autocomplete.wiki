@@ -1,1 +1,122 @@
-Welcome to the smartmet-plugin-autocomplete wiki!
+# Introduction
+
+The autocomplete plugin provides geolocation services for HTML text
+fields and IP based location detection. The main idea is to provide a
+<a href =
+"https://developers.google.com/maps/documentation/javascript/places-autocomplete">Google
+Suggest type API</a> geographic information stored in the fminames
+database. Autocomplete is a feature of the Places library in the
+Google Maps JavaScript API. The autocomplete API can provide a
+type-ahead-search behavior of the Google Maps search field. When a
+user starts typing an address, autocomplete will fill in the rest.
+
+# Main features
+
+The main features offered by  the plugin are as follows:
+1. JSON output
+2. Keyword identifies set of allowed locations
+3. Language selection
+4. Pretty printing for debugging purposes
+5. Product specific customization of forecast parameters
+6. Pagination of results
+
+
+# Query string options
+
+Below we describe the query string options. The default value for each option is given in parenthesis. If there is no default value specified, the option is compulsory.
+
+<b>keyword </b>
+
+The keyword identifies the set of locations enabled in autocomplete. The allowed keywords are listed in
+
+<pre><code> fminames.keywords </code></pre>
+
+and the locations for each keyword in
+
+<pre><code> fminames.keywords_has_geonames </code></pre>
+
+The keywords are maintained using the Ilmatie interface.
+
+<b>pattern </b> 
+
+The pattern is the beginning of the location name usually
+typed by the user. Smartmet server converts the UTF8 input to
+iso-latin-8859-1 and to lower case to make comparisons
+easier. However, this does not equal full collation services, and the
+implementation should be improved using the forthcoming Boost Unicode
+library.
+
+<b> lang (fi) </b>
+
+The selected language using a 2-character language ISO-code. If no specific translation exists for a location, the primary name for the location will be returned.
+
+
+<b> maxresults (15)  </b>
+
+The number of results to return in one page.
+
+
+<b> page (0)  </b>
+
+The page number. This option works in conjuction with the maxresults option.
+
+
+<b> format (json)  </b>
+
+This option is deprecated. PHP-serialization used to be supported, but the support was terminated when json_spirit was taken into use.
+
+<b> pretty (0) </b>
+
+Pretty print is used mostly for debugging purposes (and regression tests to spot changes more easily).
+
+<b> product () </b>
+
+Identify a product name to add localized forecast data to the output. The allowed product names are listed in a table.
+
+<pre><code> autocomplete.products </code></pre>
+
+and the forecast parameters for each product in
+
+and the forecast parameters for each product in
+
+<pre><code> autocomplete.parameters </code></pre>
+
+The default is not to include a forecast in the output.
+
+<b>timeformat (iso)  </b>
+
+The output format as supported by MacGyver::TimeFormatter (iso, xml, timestamp, sql).
+
+<b> locale (fi_FI)  </b>
+
+Localization may be used for formatting locale specific forecast parameters.
+<b> stamp () </b>
+
+Alternate forecast start time used only for creating static regression tests.
+
+# Formatting numeric values
+These options are work in progress.
+
+The same options as used in the pointforecast-plugin are available for formatting floating point values:
+
+* missingtext
+* width
+* fill
+* adjustfield
+*  showpos
+*  uppercase
+*  floatfield
+
+# Geolocation
+
+If the option 
+
+<pre><code>locate  </code></pre>
+
+is set, the plugin will attempt to locate the user at the city level, which is the level of accuracy available with the GeoIP database for free.
+
+If the IP is given using the option  that IP will be located. Otherwise the request will be parsed for the header  and if that is not available, actual request IP will be used.
+<pre><code> ip </code></pre>
+ 
+The forecast will be added to the result as usual if a product has been specified.
+<pre><code> X-Forwarded-For </code></pre>
