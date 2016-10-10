@@ -1,3 +1,9 @@
+  * [Introduction](#introduction)
+  * [Main features](#main-features)
+  * [Query string options](#query-string-options)
+  * [Formatting numeric values](#formatting-numeric-values)
+  * [Geolocation](#geolocation)
+
 # Introduction
 
 The autocomplete plugin provides geolocation services for HTML text
@@ -12,12 +18,13 @@ user starts typing an address, autocomplete will fill in the rest.
 
 # Main features
 
-The main features offered by  the plugin are as follows:
-1. JSON output
-2. Keyword identifies set of allowed locations
-3. Language selection
-4. Pretty printing for debugging purposes
-5. Product specific customization of forecast parameters
+The main 
+ features offered by  the plugin are as follows:
+1.JSON output
+2.Keyword identifies set of allowed locations
+3.Language selection
+4.Pretty printing for debugging purposes
+5.Product specific customization of forecast parameters
 6. Pagination of results
 
 
