@@ -1,4 +1,4 @@
-Table of Contents
+ Table of Contents
 =================
 
   * [Introduction](#introduction)
@@ -21,7 +21,7 @@ Table of Contents
 
 # Introduction
 
-The autocomplete plugin provides geolocation services for HTML text
+The Smartmet autocomplete plugin provides geolocation services for HTML text
 fields and IP based location detection. The main idea is to provide a
 <a href =
 "https://developers.google.com/maps/documentation/javascript/places-autocomplete">Google
@@ -57,16 +57,14 @@ and the locations for each keyword in
 
 <pre><code> fminames.keywords_has_geonames </code></pre>
 
-The keywords are maintained using the Ilmatie interface.
+
 
 ##pattern  
 
 The pattern is the beginning of the location name usually
 typed by the user. Smartmet server converts the UTF8 input to
 iso-latin-8859-1 and to lower case to make comparisons
-easier. However, this does not equal full collation services, and the
-implementation should be improved using the forthcoming Boost Unicode
-library.
+easier. The  collation sevices are in use.
 
 ## lang (fi) 
 
@@ -117,7 +115,6 @@ Localization may be used for formatting locale specific forecast parameters.
 Alternate forecast start time used only for creating static regression tests.
 
 # Formatting numeric values
-These options are work in progress.
 
 The same options as used in the pointforecast-plugin are available for formatting floating point values:
 
@@ -137,8 +134,13 @@ If the option
 
 is set, the plugin will attempt to locate the user at the city level, which is the level of accuracy available with the GeoIP database for free.
 
-If the IP is given using the option  that IP will be located. Otherwise the request will be parsed for the header  and if that is not available, actual request IP will be used.
+If the IP is given using the option 
 <pre><code> ip </code></pre>
- 
-The forecast will be added to the result as usual if a product has been specified.
+
+, that  IP will be located. Otherwise the request will be parsed for the header
+
 <pre><code> X-Forwarded-For </code></pre>
+
+ , and if that is not available, actual request IP will be used. 
+
+If GET-parameters contains product-parameter (i.e. &product=rich), corresponding weather forecast information is added to the response.
