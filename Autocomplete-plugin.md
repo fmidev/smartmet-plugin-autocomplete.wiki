@@ -1,8 +1,23 @@
+Table of Contents
+=================
+
   * [Introduction](#introduction)
   * [Main features](#main-features)
   * [Query string options](#query-string-options)
+    * [keyword](#keyword)
+    * [pattern](#pattern)
+    * [lang (fi)](#lang-fi)
+    * [maxresults (15)](#maxresults-15)
+    * [page (0)](#page-0)
+    * [format (json)](#format-json)
+    * [pretty (0)](#pretty-0)
+    * [product ()](#product-)
+    * [timeformat (iso)](#timeformat-iso)
+    * [locale (fi_FI)](#locale-fi_fi)
+    * [stamp () y](#stamp--y)
   * [Formatting numeric values](#formatting-numeric-values)
   * [Geolocation](#geolocation)
+
 
 # Introduction
 
@@ -32,7 +47,7 @@ The main
 
 Below we describe the query string options. The default value for each option is given in parenthesis. If there is no default value specified, the option is compulsory.
 
-<b>keyword </b>
+##keyword
 
 The keyword identifies the set of locations enabled in autocomplete. The allowed keywords are listed in
 
@@ -44,7 +59,7 @@ and the locations for each keyword in
 
 The keywords are maintained using the Ilmatie interface.
 
-<b>pattern </b> 
+##pattern  
 
 The pattern is the beginning of the location name usually
 typed by the user. Smartmet server converts the UTF8 input to
@@ -53,30 +68,30 @@ easier. However, this does not equal full collation services, and the
 implementation should be improved using the forthcoming Boost Unicode
 library.
 
-<b> lang (fi) </b>
+## lang (fi) 
 
 The selected language using a 2-character language ISO-code. If no specific translation exists for a location, the primary name for the location will be returned.
 
 
-<b> maxresults (15)  </b>
+## maxresults (15)  
 
 The number of results to return in one page.
 
 
-<b> page (0)  </b>
+## page (0)  
 
 The page number. This option works in conjuction with the maxresults option.
 
 
-<b> format (json)  </b>
+## format (json)  
 
 This option is deprecated. PHP-serialization used to be supported, but the support was terminated when json_spirit was taken into use.
 
-<b> pretty (0) </b>
+## pretty (0) 
 
 Pretty print is used mostly for debugging purposes (and regression tests to spot changes more easily).
 
-<b> product () </b>
+## product () 
 
 Identify a product name to add localized forecast data to the output. The allowed product names are listed in a table.
 
@@ -90,14 +105,14 @@ and the forecast parameters for each product in
 
 The default is not to include a forecast in the output.
 
-<b>timeformat (iso)  </b>
+##timeformat (iso)  
 
 The output format as supported by MacGyver::TimeFormatter (iso, xml, timestamp, sql).
 
-<b> locale (fi_FI)  </b>
+## locale (fi_FI)  
 
 Localization may be used for formatting locale specific forecast parameters.
-<b> stamp () </b>
+## stamp () y
 
 Alternate forecast start time used only for creating static regression tests.
 
