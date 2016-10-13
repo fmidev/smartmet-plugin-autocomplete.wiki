@@ -1,1 +1,1 @@
-[](autocomplete_example.png)
+![](autocomplete_example.png)
