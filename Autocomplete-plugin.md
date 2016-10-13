@@ -21,6 +21,15 @@
 
 # Introduction
 
+The Smartmet autocmplete plugin provides an efficient and a fast method
+for completing the search locations.  It provides the location
+information enriched with simple weather information.  The
+figure below  shows how the autocomplete plugin suggests several
+location information when  a query "de" is given.
+
+![](autocomplete_example.png)
+
+
 The Smartmet autocomplete plugin provides geolocation services for HTML text
 fields and IP based location detection. The main idea is to provide a
 <a href =
