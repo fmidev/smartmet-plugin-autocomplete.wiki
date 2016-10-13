@@ -1,1 +1,1 @@
-[][file:///home/daniel/fmidev/smartmet-server/smartmet-plugin-autocomplete.wiki/autocomplete_example.png]
+[](autocomplete_example.png)
