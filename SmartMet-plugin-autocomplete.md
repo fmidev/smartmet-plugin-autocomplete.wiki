@@ -21,7 +21,7 @@
 
 # Introduction
 
-The Smartmet autocmplete plugin provides an efficient and a fast method
+The SmartMet autocmplete plugin provides an efficient and a fast method
 for completing the search locations.  It provides the location
 information enriched with simple weather information.  The
 figure below  shows how the autocomplete plugin suggests several
@@ -30,7 +30,7 @@ location information when  we start  to type a search location "de".
 ![](autocomplete_example.png)
 
 
-The Smartmet autocomplete plugin provides geolocation services for HTML text
+The SmartMet autocomplete plugin provides geolocation services for HTML text
 fields and IP based location detection. The main idea is to provide a
 <a href =
 "https://developers.google.com/maps/documentation/javascript/places-autocomplete">Google
@@ -71,7 +71,7 @@ and the locations for each keyword in
 ##pattern  
 
 The pattern is the beginning of the location name usually
-typed by the user. Smartmet server converts the UTF8 input to
+typed by the user. SmartMet server converts the UTF8 input to
 iso-latin-8859-1 and to lower case to make comparisons
 easier. The  collation sevices are in use.
 
