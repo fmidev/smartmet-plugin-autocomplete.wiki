@@ -34,13 +34,12 @@ products:
 
 ## Configuration attributes
 
-It is recommended to set default values for the following parameters at least in the autocomplete.conf file: 
-* keyword
-* lang
-* max
+The following variables must be set in the configuration file:
+* language
+* locale
+* maxresults
 * pretty
 * timeformat
-* locale
 
 ### keyword
 Keyword is used to identify the set of locations enabled in autocomplete.
