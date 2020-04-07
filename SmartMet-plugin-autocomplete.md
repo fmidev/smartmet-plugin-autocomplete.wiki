@@ -7,7 +7,7 @@
     * [keyword](#keyword)
     * [pattern](#pattern)
     * [lang (fi)](#lang-fi)
-    * [maxresults (15)](#maxresults-15)
+    * [max (15)](#max-15)
     * [page (0)](#page-0)
     * [format (json)](#format-json)
     * [pretty (0)](#pretty-0)
@@ -80,7 +80,7 @@ easier. The  collation sevices are in use.
 The selected language using a 2-character language ISO-code. If no specific translation exists for a location, the primary name for the location will be returned.
 
 
-## maxresults (15)  
+## max (15)  
 
 The number of results to return in one page.
 
