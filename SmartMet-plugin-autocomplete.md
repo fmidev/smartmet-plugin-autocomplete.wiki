@@ -56,7 +56,7 @@ The main
 
 Below we describe the query string options. The default value for each option is given in parenthesis. If there is no default value specified, the option is compulsory.
 
-##keyword
+## keyword
 
 The keyword identifies the set of locations enabled in autocomplete. The allowed keywords are listed in
 
@@ -68,7 +68,7 @@ and the locations for each keyword in
 
 
 
-##pattern  
+## pattern  
 
 The pattern is the beginning of the location name usually
 typed by the user. SmartMet server converts the UTF8 input to
@@ -112,7 +112,7 @@ and the forecast parameters for each product in
 
 The default is not to include a forecast in the output.
 
-##timeformat (iso)  
+## timeformat (iso)  
 
 The output format as supported by MacGyver::TimeFormatter (iso, xml, timestamp, sql).
 
