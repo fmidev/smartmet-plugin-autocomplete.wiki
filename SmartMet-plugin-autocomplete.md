@@ -66,7 +66,7 @@ and the locations for each keyword in
 
 <pre><code> fminames.keywords_has_geonames </code></pre>
 
-
+Since Aug 4th 2021 the keyword may be a comma separated list. This enables one to join search results say from city names, amusement parks, golf courses etc.
 
 ## pattern  
 
